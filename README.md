@@ -2,4 +2,5 @@
 
 ## Writeups
 
-- [The Unwinnable Game](<The Unwinnable Game.md>)
+- [The Unwinnable Game](SQ1%3A%20The%20Unwinnable%20Game.md)
+- [Office Box](SQ2%3A%20Office%20Box.md)
